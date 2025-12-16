@@ -30,7 +30,7 @@ html, body {
   display: flex;
   height: 4vh;
   background-color: #D9D9D9;
-  width: min(300px, 50%);
+  width: 300px;
   border-radius: 16px;
   align-items: center;
   justify-content: center;
@@ -65,7 +65,7 @@ html, body {
 .search-box{
   display: flex;
   height: 4vh;
-  width: min(30vw, 40%);
+  width: 30vw;
   background-color: #D9D9D9;
   border-radius: 16px;
   margin-right: 40px;
@@ -104,22 +104,15 @@ html, body {
 .semestre{
   display: flex;
   align-items: center;
-  width: 10%;
-  justify-content: flex-start;
-  padding: 0 12px;
-  box-sizing: border-box;
-  margin-left: 20px;
+  width: 250px;
+  margin-top: 20px;
+  justify-content: space-between;
 }
 
 .semestre-title{
   font-family: Inter;
   font-weight: 500;
-  margin-left: 0;
-}
-
-/* Alinha todos os botões de colapso na mesma posição à direita */
-.semestre .box-btn{
-  margin-left: auto;
+  margin-left: 50px;
 }
 
 .courses{
@@ -137,26 +130,25 @@ html, body {
   display: flex;
   flex-direction: column;
   background-color: #D9D9D9;
-  width: min(480px, 90%);
+  width: 480px;
   height: 12vh;
-  padding: 12px;
   border: none;
   border-radius: 24px;
-  align-items: flex-start;
+  align-items: center;
   text-decoration: none;
-  box-sizing: border-box;
+  box-shadow: 2px -1px 1px 1px rgba(148, 144, 144, 0.5);
 }
 
 .course-link:hover{
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid #9c9898;
 }
 
 .course-card{
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  align-self: stretch;
-  width: 100%;
+  align-self: center;
+  width: 15vw;
   height: 4vh;
   margin-top: 2vh;
   font-size: 24px;
@@ -175,19 +167,16 @@ html, body {
 }
 
 .course-name{
-  display: block;
-  width: 100%;
+  display: flex;
+  width: 15vw;
   font-family: inter;
   font-weight: 400;
-  font-size: 20px;
+  font-size: 20px;  
   text-align: left;
   color: #444444;
-  margin-top: 8px;
-  padding-left: 4px;
-  box-sizing: border-box;
 }
 
-@media (max-width: 1200px), (max-height: 1000px) {
+@media (max-width: 1600px), (max-height: 1000px) {
   .top-box{
     height: 10vh;
   }
@@ -235,7 +224,7 @@ html, body {
   }
 
   .course-link{
-    width: 90%;
+    width: 18vw;
     height: 20vh;
   }
 
@@ -245,69 +234,6 @@ html, body {
 
   .course-name{
     font-size: 15px;
-    width: 100%;
-    padding-left: 4px;
   }
 
-}
-
-@media (max-width: 1200px){
-
-  .graduacao-box{
-    width: min(60%, 400px);
-    margin: auto;
-  }
-
-  .search-box{
-    width: min(60%, 400px);
-    margin: auto;
-    justify-content: center;
-  }
-
-  .courses{
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    justify-items: center;
-    align-items: center;
-    padding: 10px;
-  }
-  .course-card{
-    flex-direction: column;
-    width: 150px;
-    align-self: center;
-    justify-content: center;
-    text-align: center;
-    margin-bottom: 10px;
-    margin-top: 20px;
-  }
-  .course-link{
-    flex-direction: column;
-    width: min(85%, 400px);
-    height: 200px;
-    margin-bottom: 10px;
-  }
-
-  .course-title{
-    font-size: 20px;
-  }
-
-  .course-name{
-    width: 150px;
-    text-align: center;
-    align-self: center;
-  }
-
-
-}
-
-
-@media (max-width: 768px) {
-  .top-box{
-    flex-direction: column;
-    justify-content: center;
-    align-items: left;
-  }
-
-   .graduacao-box{
-    margin-bottom: 10px;
-  }
 }
